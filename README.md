@@ -28,11 +28,20 @@
 
 ---
 
-### 🎯 Featured Projects
-1. 📈 **[quant-research-backtester](https://github.com/hoholebg/quant-research-backtester)** : High-performance Numba-accelerated backtesting suite for yield curves, FX & Fixed Income.
-2. 📄 **[fixed-income-doc-intelligence](https://github.com/hoholebg/fixed-income-doc-intelligence)** : Automated prospectus parsing engine leveraging Docling & surya-OCR (90% fill rate).
-3. 🤖 **[agentic-prediction-arbitrage](https://github.com/hoholebg/agentic-prediction-arbitrage)** : NLP credibility scoring & agentic signal generation for Polymarket & UMA contracts.
-4. 🚀 **[starthec-ignite-hub](https://github.com/hoholebg/starthec-ignite-hub)** : Full-stack startup hub for the HEC Paris ecosystem.
+### 🎯 Portfolio Repositories
+
+#### 🏛️ Quantitative Finance & Derivatives (Societe Generale CIB & Anaxis AM)
+1. 🏛️ **[exotic-derivatives-backtester](https://github.com/hoholebg/exotic-derivatives-backtester)** : Monte Carlo & Black-Scholes pricers for Phoenix Autocalls, Barrier Options, and index Volatility Control rebalancing algorithms.
+2. 📉 **[yield-curve-relative-value](https://github.com/hoholebg/yield-curve-relative-value)** : Nelson-Siegel yield curve parametric fitting & corporate bond Z-spread relative value trade generator.
+3. 📄 **[fixed-income-doc-intelligence](https://github.com/hoholebg/fixed-income-doc-intelligence)** : Automated prospectus parsing pipeline using Docling, surya-OCR & TableTransformer (90% fill rate).
+
+#### 📈 Systematic Trading & Machine Learning
+4. ⚡ **[quant-research-backtester](https://github.com/hoholebg/quant-research-backtester)** : High-performance Numba-accelerated Monte Carlo path generator & systematic FX/Fixed Income backtester.
+5. 🐦 **[twitter-sentiment-equity-predictor](https://github.com/hoholebg/twitter-sentiment-equity-predictor)** : Financial NLP pipeline & time-series ML benchmark (RF, XGBoost, OLS, KNN) predicting stock price movements.
+6. 🤖 **[agentic-prediction-arbitrage](https://github.com/hoholebg/agentic-prediction-arbitrage)** : Autonomous agent scanning UMA/Polymarket contracts with NLP credibility scoring for prediction market arbitrage.
+
+#### 🚀 Ecosystem & Leadership
+7. 🚀 **[starthec-ignite-hub](https://github.com/hoholebg/starthec-ignite-hub)** : Full-stack React & TypeScript platform for the START HEC Ignite Hub startup ecosystem.
 
 ---
 *(Award-winning poet & Quantitative Finance Enthusiast based in Paris, France 🇫🇷)*
